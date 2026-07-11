@@ -1,41 +1,21 @@
-# Simple Python Calculator
+Python Beginner Projects
 
-This is a basic calculator made with Python.
+This repository contains Python projects Im building while learning programming. Each project helps me practice Python concepts such as user input, loops, conditionals, modules, lists, dictonaries, strings, etc.
 
-The program asks the user to:
-- Choose an operator (`+`, `-`, `*`, or `/`)
-- Enter two numbers
-- Display the answer
+Projects
+Calculator
 
-## Example
+A command-line calculator that performs:
 
-```text
-Enter an operator (+ - * /): +
-Enter the first number: 10
-Enter the second number: 5
-15.0
-```
+Addition
+Subtraction
+Multiplication
+Division
+Invalid operator handling
+Password Generator
 
-## How to Run
+A random password generator that:
 
-1. Make sure Python is installed.
-2. Open a terminal.
-3. Run the program:
-
-```bash
-python calculator.py
-```
-
-## What I Learned
-
-- Using `input()`
-- Variables
-- `if`, `elif`, and `else` statements
-- Basic math operations
-- Printing output
-
-## Author
-
-**Jacory**
-
-Created while learning Python.
+Lets the user choose the password length
+Uses letters, numbers, and special characters
+Generates a secure random password
