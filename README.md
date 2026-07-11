@@ -12,6 +12,9 @@ Subtraction
 Multiplication
 Division
 Invalid operator handling
+
+
+
 Password Generator
 
 A random password generator that:
