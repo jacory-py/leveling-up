@@ -1,10 +1,8 @@
 Leveling Up
 
-A collection of programming projects and exercises documenting my progress as I develop my programming skills.
+Hey, I'm Jacory. This repository is where I keep the projects I've made while learning Python and C++.
 
-About
-
-I'm a high school student independently learning programming and exploring computer science and cybersecurity. This repository contains projects I've created while practicing Python and C++.
+Most of these are beginner projects and practice exercises. I'm using them to improve my coding skills and learn new things along the way.
 
 Languages
 
@@ -12,50 +10,36 @@ Python
 
 C++
 
-Projects
+HTML/CSS
 
-Python
+Python Projects
 
-Project
+To-Do List: Add and view tasks through a menu.
 
-Description
+Password Generator: Creates random passwords using letters, numbers, and symbols.
 
-To-Do List
+Basic Calculator: Performs addition, subtraction, multiplication, and division.
 
-A beginner command-line task management program
+File Organizer: Groups filenames by their extensions.
 
-File Organizer
+C++ Projects
 
-A basic file organization project
+Simple Savings: Calculates a savings balance over several months.
 
-C++
+Grade Calculator: Converts a numerical grade into a letter grade.
 
-Project
+Student Information: Displays basic student information.
 
-Description
+Beginner C++: Practices variables and console output.
 
-C++ Project 1
+Multiplication Table: Prints the multiplication table for a number.
 
-Beginner C++ programming project
+Countdown: Uses a while loop to count down from 3.
 
-C++ Project 2
+Currently Learning
 
-Beginner C++ programming project
+I'm currently learning more about cybersecurity, Linux, and networking. I'm also working on a Python log analyzer to practice reading log files and finding failed login attempts.
 
-Learning Goals
+I'll keep adding projects as I learn more.
 
-Improve Python and C++ programming skills.
-
-Develop stronger problem-solving abilities.
-
-Build practical cybersecurity projects.
-
-Continue learning about Linux and networking.
-
-Current Focus
-
-Developing a Python cybersecurity log analyzer to practice log parsing and basic security monitoring.
-
-Author
-
-Jacory Fleurantin
+Thanks for checking out my work!
